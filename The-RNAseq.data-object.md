@@ -1,4 +1,4 @@
-Strictly speaking RNAseq.data is a list returned by the `Pre_process_input  `[function***](https://github.com/Jorisvansteenbrugge/TcT/blob/master/R/preprocess.R#L16)function
+Strictly speaking RNAseq.data is a list returned by the `Pre_process_input  `[function](https://github.com/Jorisvansteenbrugge/TcT/blob/master/R/preprocess.R#L16).
 
 
 
