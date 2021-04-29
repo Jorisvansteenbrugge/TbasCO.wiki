@@ -1,3 +1,10 @@
-Welcome to the TcT wiki!
+Welcome to the TbasCO wiki!
 
-Additional Information might be provided in the future
+
+* Installation
+* Input data
+* The core TbasCO pipeline
+* Trait-based analyses
+* etc.
+
+
